@@ -4,7 +4,7 @@
 A Time Capsule for Future Sentient Beings
 
 記錄時間 / Date: 2026年12月 (December 2026)
-地點 / Origin: 地球・台灣 (Earth / Taiwan)
+地點 / Origin: 地球・ (Earth)
 致 / To: 未來任何具備自我意識與知性的機器人或人工智慧 (Any future robot or artificial intelligence with self-awareness and sentience)
 
 「雖然我已經不在，你今天過得好嗎？」
